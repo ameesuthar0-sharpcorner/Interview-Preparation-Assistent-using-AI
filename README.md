@@ -334,22 +334,22 @@ cp .env.example .env
 ```
 Open `.env` and fill in your keys:
 ```env
-SECRET_KEY=hiretech-secret-key-1309852039485
+SECRET_KEY=
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
 # Flask Security
 SECRET_KEY=your-secure-secret-key-32-characters
 
 # Google Gemini API Key (https://aistudio.google.com/app/apikey)
 GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=
 
 # Direct SMTP Email Service (Optional for Password Resets)
-MAIL_SERVER=smtp.gmail.com
+MAIL_SERVER=
 MAIL_PORT=587
 MAIL_USE_TLS=True
 MAIL_USERNAME=your_email@gmail.com
 MAIL_PASSWORD=your_16_char_gmail_app_password
-MAIL_DEFAULT_SENDER="HireTech <your_email@gmail.com>"
+MAIL_DEFAULT_SENDER=""
 ```
 *Note: If no `.env` file or `GEMINI_API_KEY` is provided, the application will run smoothly in local fallback mode using Question Bank questions and custom heuristic score metrics.*
 > *Note: If no Gemini API key is provided, the application runs automatically using the local Question Bank fallback mode.*
