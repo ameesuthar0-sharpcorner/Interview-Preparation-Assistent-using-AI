@@ -401,6 +401,12 @@ class ResultWrapper:
         self.posture_score = data.get('posture_score')
         self.eye_contact_score = data.get('eye_contact_score')
         self.gesture_summary = data.get('gesture_summary')
+        
+        Django==6.1.4
+        asgiref==3.13.0
+        sqlparse==0.6.1
+        tzdata==2026.6
+
 
     def __getitem__(self, key):
         return getattr(self, key, None)
